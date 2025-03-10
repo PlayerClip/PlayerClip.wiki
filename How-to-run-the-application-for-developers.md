@@ -10,4 +10,4 @@ Do the following:
 - Run `cd player-clip`
 - Run `npm install`
 - Run `npm run dev`
-- Run `npm start`
+- Click the link to run the application: http://localhost:5173/
