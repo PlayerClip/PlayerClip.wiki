@@ -9,5 +9,6 @@ Do the following:
 - Open terminal of PlayerClip
 - Run `cd player-clip`
 - Run `npm install`
+- Run `npm install react-modal`
 - Run `npm run dev`
 - Click the link to run the application: http://localhost:5173/
